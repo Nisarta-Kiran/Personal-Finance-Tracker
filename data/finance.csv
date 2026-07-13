@@ -1,0 +1,16 @@
+Transaction_ID,Date,Category,Description,Amount,Type,Payment_Method
+1,2026-07-01,Salary,Monthly Salary,35000,Income,Bank Transfer
+2,2026-07-02,Food,Breakfast,120,Expense,UPI
+3,2026-07-02,Transport,Bus Ticket,40,Expense,Cash
+4,2026-07-03,Shopping,T-Shirt,850,Expense,Credit Card
+5,2026-07-03,Bills,Electricity Bill,1800,Expense,UPI
+6,2026-07-04,Entertainment,Movie Ticket,350,Expense,UPI
+7,2026-07-05,Food,Lunch,250,Expense,Cash
+8,2026-07-06,Medical,Medicine,650,Expense,UPI
+9,2026-07-07,Education,Online Course,1200,Expense,Credit Card
+10,2026-07-08,Salary,Freelance Work,5000,Income,Bank Transfer
+11,2026-07-09,Food,Dinner,300,Expense,UPI
+12,2026-07-10,Shopping,Shoes,2200,Expense,Credit Card
+13,2026-07-11,Transport,Auto Fare,150,Expense,Cash
+14,2026-07-12,Bills,Internet Bill,900,Expense,UPI
+15,2026-07-13,Entertainment,Cricket Match Ticket,1200,Expense,Debit Card
